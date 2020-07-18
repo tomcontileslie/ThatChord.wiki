@@ -19,7 +19,7 @@ Anyway, let's get started!
 
 ## 1. Install Homebrew
 
-[Homebrew](https://brew.sh/) is a package manager for your Mac that runs in your Terminal. A number of popular applications, including Python, can be installed with Homebrew using very simple commands. If you already have Homebrew (you can check by running `brew` in you command line - if you get "command not found", then you haven't got it), skip this section. Otherwise, to install Homebrew, run the following in your Terminal:
+[Homebrew](https://brew.sh/) is a package manager for your Mac that runs in your Terminal. A number of popular applications, including Python, can be installed with Homebrew using very simple commands. If you already have Homebrew (you can check by running `brew` in your Terminal - if you get "command not found", then you haven't got it), skip this section. Otherwise, to install Homebrew, run the following in your Terminal:
 
 ```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
