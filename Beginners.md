@@ -1,6 +1,6 @@
 # A step-by-step guide to setting up and automating ThatChord
 
-This guide is intended for stringed instrument players with little to no experience with programming, git, python and the command line. No prerequisites are necessary and this setup takes at most 10 minutes. At the end of this guide, you should hopefully have one-click access to ThatChord on your desktop computer: an ad-free, powerful, fast and fully customisable chord diagram generator.
+This guide is intended for stringed instrument players with little to no experience with programming, git, python and the command line. No prerequisites are necessary and this setup takes at most 10 minutes. At the end of this guide, you should hopefully have one-click access to [ThatChord](https://github.com/tomcontileslie/ThatChord) on your desktop computer: an ad-free, powerful, fast and fully customisable chord diagram generator.
 
 **_Please note that this installation guide only works for MacOS users. ThatChord works with Linux and Windows too, but the automation that this guide sets up will not work for other platforms._**
 
