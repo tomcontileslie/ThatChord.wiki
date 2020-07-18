@@ -41,7 +41,7 @@ We're going to use git to create your own personal copy of all the ThatChord fil
 
 ```
 cd ~/Documents
-git clone https://github.com/tomcontileslie/ThatChord ThatChord
+git clone https://github.com/tomcontileslie/ThatChord.git ThatChord
 ```
 
 And you're done! All the Python files you need for ThatChord are already available on your computer.
