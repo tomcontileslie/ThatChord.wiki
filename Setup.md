@@ -7,4 +7,4 @@ Depending on your intended use of ThatChord, you may wish to set it up in differ
 
 Similar distinctions exist for the way in which ThatChord outputs, and potentially saves, the result. See the dedicated Settings wiki page for more information on changing the settings.
 
-If you have little to no experience using git, python and the command line, there is a step by step guide !!!here to painlessly setting up ThatChord so you don't have to think about it again.
+If you have little to no experience using git, python and the command line, there is a step by step guide [here](https://github.com/tomcontileslie/ThatChord/wiki/Beginners) to painlessly setting up ThatChord so you don't have to think about it again.
