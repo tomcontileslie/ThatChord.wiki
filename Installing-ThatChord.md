@@ -1,0 +1,7 @@
+# Installing ThatChord
+
+Depending on your intended use of ThatChord, you may wish to install it in different ways. The `settings.py` file allows you to customise exactly how removed you want to be from the code of the program. For example, the `input_type` variable allows you to choose whether you will pass the algorithm's input:
+- Directly from the file, i.e. you have to open and edit `thatchord.py` and then run it every time you want to find a chord diagram;
+- From the Python console, i.e. you can run `thatchord.py` from your favourite terminal or Python interpreter and have a prompt ask you for the chord you want;
+- As a command line parameter, i.e. you can run ThatChord from the command line by typing `python3 thatchord.py Cm7`. This approach is well-suited to automation via an alias in your `.bashrc` or `.zshrc`, for example.
+Similar distinctions exist for the way in which ThatChord outputs, and potentially saves, the result.
