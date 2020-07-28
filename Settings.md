@@ -31,7 +31,7 @@ For other settings elements, entering an unrecognised value simply means that ra
 ```
 ranking_preset = "GUITAR"
 ```
-And all this does behind the scenes is set the value of the variable `ranks` to be `[3, 0, 3, 1, 0, 5, 2, 5, 8]`: a list of ranking weights which happens to work well for guitar chords. This avoids you having to type out a long and difficult-to-remember list of numbers every time you want to change instruments. However, if you want to choose a custom list of ranks rather than using a preset, simply set the preset value to something which is not recognised -- for example, "CUSTOM" -- and then choose your ranks just underneath. For example, you could do:
+And all this does behind the scenes is set the value of the variable `ranks` to be `[3, 0, 3, 1, 0, 5, 2, 5, 8]`: a list of ranking weights which happens to work well for guitar chords. This avoids you having to type out a long and difficult-to-remember list of numbers every time you want to change instruments. However, if you want to choose a custom list of ranks rather than using a preset, simply set the preset value to something which is not recognised - for example, "CUSTOM" - and then choose your ranks just underneath. For example, you could do:
 ```
 # CHOOSE YOUR RANKING COEFFICIENT PRESET HERE, OR SET TO EMPTY TO USE SETTINGS
 # UNDERNEATH.
@@ -50,12 +50,22 @@ Similarly, entering an unrecognised preset name for `instrument_preset` will ins
 
 A number of instrument presets are available in `settings.py` which automatically set your instrument's tuning, number of frets, handedness, and a few other technical properties. A full list of recognised presets (this may not be fully up to date) is below. As you may guess, I am mostly knowledgeable in ukulele. Pull requests to ThatChord's repo which will add guitar presets are much appreciated.
 ```
-UKULELE                        (soprano ukulele)
-UKULELE-D                      (soprano, D tuning)
+UKULELE                           (soprano ukulele)
+UKULELE-D                         (soprano, D tuning)
 UKULELE-CONCERT
-UKULELE-CONCERT-LINEAR         (concert uke, low G string)
+UKULELE-CONCERT-LINEAR            (concert uke, low G string)
 UKULELE-TENOR
-UKULELE-TENOR-LINEAR           (tenor uke, low G string)
-UKULELE-TENOR-CHICAGO          (tenor uke, DGBE tuning)
-UKULELE-TENOR-CHICAGO-LINEAR   (tenor uke, DGBE tuning, low D)
+UKULELE-TENOR-LINEAR              (tenor uke, low G string)
+UKULELE-TENOR-CHICAGO             (tenor uke, DGBE tuning)
+UKULELE-TENOR-CHICAGO-LINEAR      (tenor uke, DGBE tuning, low D)
+UKULELE-BARITONE                  (baritone uke, GCEA tuning, high G)
+UKULELE-BARITONE-LINEAR           (baritone uke, GCEA tuning, low G)
+UKULELE-BARITONE-CHICAGO          (baritone uke, DGBE tuning, high D)
+UKULELE-BARITONE-CHICAGO-LINEAR   (baritone uke, DGBE tuning, high D)
+
+GUITAR
+
+BANJO                             (GDGBD, leftmost string starts at 5th fret)
+
+SAZ                               (DGA tuning)
 ```
