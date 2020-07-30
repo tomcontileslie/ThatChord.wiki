@@ -20,6 +20,9 @@ Running ThatChord is then a matter of executing the main file, `thatchord.py`. T
 
 - [re](https://docs.python.org/3/library/re.html)
 - [os](https://docs.python.org/3/library/os.html)
+- [sys](https://docs.python.org/3/library/sys.html), but only if you have chosen TERMINAL as your input format (chosen by default).
 - [Pillow](https://pillow.readthedocs.io/en/stable/), but only if you have chosen image (rather than plaintext) output in `settings.py`. This is chosen by default.
+
+The only one of these modules which is likely to not already be installed is Pillow.
 
 Information on configuring the settings and what to write in the ThatChord prompt is available on other wiki pages.
