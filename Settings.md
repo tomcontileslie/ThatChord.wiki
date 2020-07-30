@@ -70,6 +70,23 @@ BANJO                             (GDGBD, leftmost string starts at 5th fret)
 SAZ                               (DGA tuning)
 ```
 
+Writing any of the above presets with `-L` at the end will make it left-handed.
+
+If you choose a preset not in the list, the settings underneath are used. Namely, you can pick whatever tuning you want
+by changing the `tuning` variable. Enter notes as numbers, where 0 represents C, 1 is C#, and so on to 11 for B.
+So for example, an instrument tuned DGABC would be entered as:
+```
+tuning = [2, 7, 9, 11, 0]
+```
+The other settings just below the preset control the following:
+
+- `nfrets` is the number of frets on the neck. Chords diagrams going higher than your chosen number are disregarded. The lower this number if, the faster ThatChord runs (because it has less options to check).
+- `nmute` is how many strings on the left of the neck can be muted. On guitar this is typically 2, on banjo it is 1, and on ukulele it is 0 since strings are generally not muted.
+- `important` sets the minimum number of notes in a chord that must be played for the diagram to be valid. E.g. if `important` is 3 but you want `Cmaj7`, a chord with only C, G and B is valid. I recommend just setting this to the number of strings.
+- `order` is a list of the same length as the tuning which says what order the strings are in from lowest to highest. It helps in deciding how well a chord covers the bass notes.
+- set `left` to `True` for left-handed playing.
+- set `stringstarts` to a list of zeros, unless one of your instrument's strings starts partway up the neck, e.g. on a banjo, the leftmost string starts on the fifth fret. So in that case, `stringstarts = [5, 0, 0, 0, 0]`.
+
 # How to change input and output format
 
 Input and output format is governed by the following variables:
