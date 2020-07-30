@@ -69,3 +69,44 @@ BANJO                             (GDGBD, leftmost string starts at 5th fret)
 
 SAZ                               (DGA tuning)
 ```
+
+# How to change input and output format
+
+Input and output format is governed by the following variables:
+```
+input_type
+output_format
+output_method
+save_method
+save_loc
+```
+How to choose the value of each is explained below. All possible values are listed along with the consequences.
+
+## Input type
+
+This allows you to choose how your chord query is taken into the algorithm, i.e. where do you write "Cmaj7" if you want to see the diagram for Cmaj7?
+
+- Set to `DIRECT` if you wish to modify `thatchord.py` and run the file directly each time you want to see a chord. There is a variable called `request` in `thatchord.py` which is set by default to be "Gadd9". If you change this and save the algorithm with DIRECT as your input type, that string will be considered as the request.
+- Set to `CONSOLE` if you have a Python console available. Then, executing `thatchord.py` - for example, by running `python3 thatchord.py` in your command line - will open a Python console which will prompt you for input.
+- Set to `TERMINAL` if you want your request to be passed as an additional argument from the command line. For example, you will be expected to run `python3 thatchord.py Cmaj7` in your command line.
+
+## Output format
+
+- Set to `TEXT` for plaintext output.
+- Set to `PNG` for png image output. This requires the Pillow module.
+
+## Output method
+
+- Set to `PRINT` (only if your output format is `TEXT`) for the chord diagram to be printed to the Python console.
+- Set to `SPLASH` if you want the output text, or image, to be opened in a new window.
+- Set to `NONE` if you don't want to see the output. Presumably, you are either testing the algorithm's speed or saving the output somewhere via the next setting.
+
+## Save method
+
+- Set to `SINGLE` for a temp file to be created with the output text or image. This will be saved in the subfolder of your ThatChord folder specified in the `save_loc` variable. This temp file will override any existing temp file with the same name. The name will be `ThatChordTemp.png` or `ThatChordTemp.txt`.
+- Set to `LIBRARY` for the output to be saved in the same location as the previous option, but with a slightly more unique name so it's unlikely to overwrite other diagrams (unless you chose the same chord name).
+- Set to `NONE` if you don't want the output to be saved. Note that you can't splash text output if you don't save it.
+
+## Save location
+
+`save_loc` specifies what subfolder of `ThatChord/` to save output in. By default, this is `diagrams/`, which is an already existing subfolder. If you choose anything else, make sure that folder exists. Also remember to end the folder name with a forward slash.
