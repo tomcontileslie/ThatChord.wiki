@@ -15,3 +15,11 @@ If you have more experience, the best approach may be to clone this repository a
 cd ~/Documents
 git clone https://github.com/tomcontileslie/ThatChord.git ThatChord
 ```
+
+Running ThatChord is then a matter of executing the main file, `thatchord.py`. The following Python packages are considered as prerequisites:
+
+- [re](https://docs.python.org/3/library/re.html)
+- [os](https://docs.python.org/3/library/os.html)
+- [Pillow](https://pillow.readthedocs.io/en/stable/), but only if you have chosen image (rather than plaintext) output in `settings.py`. This is chosen by default.
+
+Information on configuring the settings and what to write in the ThatChord prompt is available on other wiki pages.
