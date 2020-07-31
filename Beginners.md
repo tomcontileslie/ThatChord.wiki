@@ -55,13 +55,18 @@ git pull origin master
 
 You are, of course, also welcome to make your own modifications to the source code in your local copy. If you have improvements to suggest, come back to this GitHub repository and check out the Issues page, or fork my repository and submit a pull request.
 
-## 4. Install Pillow
+## 4. Install Pillow and PyYAML
 
-[Pillow](https://pillow.readthedocs.io/en/stable/) is a version of the Python Imaging Library (PIL) that allows Python to draw, modify and save images. ThatChord is able to draw chord diagrams for you and requires the Pillow add-on to do this. You can run ThatChord without Pillow, if you change the settings so that the program outputs plaintext diagrams rather than images. But I recommend you install Pillow as follows:
+[Pillow](https://pillow.readthedocs.io/en/stable/) is a version of the Python Imaging Library (PIL) that allows Python to draw, modify and save images. ThatChord is able to draw chord diagrams for you and requires the Pillow add-on to do this. You can run ThatChord without Pillow, if you change the settings so that the program outputs plaintext diagrams rather than images.
+
+[PyYAML](https://pyyaml.org/wiki/PyYAMLDocumentation) is a Python package which reads the settings out of your settings file. This is necessary for ThatChord to run.
+
+Thankfully, both packages can be installed easily:
 
 ```
 python3 -m pip install --upgrade pip
 python3 -m pip install --upgrade Pillow
+python3 -m pip install --upgrade pyyaml
 ```
 
 At this point, ThatChord should work! Try typing:
