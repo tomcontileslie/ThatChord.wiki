@@ -1,3 +1,5 @@
+**NOTE JAN 2021: this page is outdated and settings are now modified in settings.yml, not settings.py. Some of the guidance below still holds, but I will update this page eventually to represent the current state of things. Please contact me (e.g. by raising an issue) if you encounter any issues, I am happy to help.**
+
 # Using ThatChord's Settings file
 
 The instrument that ThatChord finds chord diagrams for is customisable almost exclusively through its settings file: `settings.py`, in the main folder. This file also contains settings regarding how input and output is handled. This wiki page will cover:
